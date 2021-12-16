@@ -1,4 +1,4 @@
-To know if someone has joined your server, you need to connect to the gateway. Additionally, you will also need to enable the "server members intent" for you application. You can visit the [Discord Developer Portal](https://discord.com/developers/applications).
+To know if someone has joined your server, you need to connect to the gateway. Additionally, you will also need to enable the "server members intent" for you application. Visit [Discord Developer Portal](https://discord.com/developers/applications) to find your application, and then click "Bot."
 
 ![](https://user-images.githubusercontent.com/43933794/146430539-3c0f7ed5-06ee-49ff-8379-ba821b549cc3.png)
 
