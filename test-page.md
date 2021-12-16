@@ -1,1 +1,0 @@
-<p align="center">&#8701 Previous Page | Next Page &#8594</p>
