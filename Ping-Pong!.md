@@ -44,6 +44,8 @@ const gateway = new GatewayClient(token, {
 await gateway.connect();
 ```
 
+An explanation for what is going on here:
+
 Replace `<TOKEN>` with your bot's token. To get your bot's token, you can visit the [Discord Developer Portal](https://discord.com/developers/applications). Although it is unrecommended to hard-code your bot's token into your program, we will do it here for demonstration purposes.
 
 ```ts
