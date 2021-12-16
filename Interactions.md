@@ -25,8 +25,11 @@ You can use [`core/http`](https://github.com/apacheli/whirlybird/tree/dev/core/h
       const interaction = payload.d;
 
       if (interaction.data?.name === "ping") {
-        http.createInteractionResponse(interaction.id, interaction.token, {
-          content: "pong",
+        await http.createInteractionResponse(interaction.id, interaction.token, {
+          data: {
+            content: "pong",
+          },
+          type: InteractionCallbackType.ChannelMessageWithSource,
         });
       }
       break;
@@ -71,7 +74,16 @@ for await (const conn of Deno.listen({ port: 1337 })) {
 }
 ```
 
-It is mandatory to respond to an interaction. Otherwise, it will "fail."
+It is mandatory to respond to an interaction. Otherwise, it will "fail." For unwanted interactions, you can reply with an ephemeral message notifying the user:
+
+```ts
+import { InteractionCallbackDataFlags } from "https://github.com/apacheli/whirlybird/raw/dev/core/types/mod.ts";
+
+callback(InteractionCallbackType.ChannelMessageWithSource, {
+  content: "Do not do that!",
+  flags: InteractionCallbackDataFlags.Ephemeral,
+});
+```
 
 You must enable the `application.commands` scope for you bot if you want to use your bot's application commands.
 
