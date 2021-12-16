@@ -1,4 +1,4 @@
-This chapter will discuss how you can use Whirlybird to program more complex features for your Discord application.
+This chapter will discuss how you can use Whirlybird to program more complex features into your Discord application.
 
 ### Topics
 
