@@ -72,4 +72,6 @@ const gateway = new GatewayClient(token, {
 });
 ```
 
+![](https://user-images.githubusercontent.com/43933794/146319245-628c9811-6319-438c-8c54-ceb14d3d1d6c.png)
+
 [[&#8592; Previous Article|Installing Whirlybird]] | [[Next Article &#8594;|Setting Up a Development Environment]]
