@@ -2,4 +2,4 @@ Installing Whirlybird into your program is as simple as importing them directly 
 
 There are currently 5 modules within the Whirlybird ecosystem:
 
-- [`core/gateway`](.github) - what
+- [`core/gateway`](../blob/master/.github) - what
