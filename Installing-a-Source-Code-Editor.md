@@ -12,4 +12,4 @@ There are many more source-code editors out there waiting to be your favorite. Y
 
 #
 
-[[&#8592; Previous Article: Setting Up a Development Environment|Setting Up a Development Environment]] | [[Next Article: JavaScript Versus TypeScript &#8594;|JavaScript Versus TypeScript]]
+[[&#8592; Previous Article: Setting Up a Development Environment|Setting Up a Development Environment]] | [[Next Article: Using the Deno Formatter and Linter &#8594;|Using the Deno Formatter and Linter]]
