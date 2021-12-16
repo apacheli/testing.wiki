@@ -1,1 +1,1 @@
-custom footer
+[Getting Started](#getting-started)
