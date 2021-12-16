@@ -1,7 +1,5 @@
 This chapter will discuss how you can set up a development environment.
 
-Setting up a development environment will drastically enhance your development experience. It helps set up a consistent code standard for your project. It's helpful for open-source projects such as Whirlybird!
-
 ### Topics
 
 - [[Installing a Source-Code Editor]]
