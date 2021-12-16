@@ -17,7 +17,7 @@ In your `main.ts` file:
 import { GatewayClient, HttpClient } from "./deps.ts";
 ```
 
-Whirlybird also provides 3 additional modules that can import if you need them:
+Whirlybird also provides 3 additional modules that you can import if you need them:
 
 ```ts
 export * from "https://github.com/apacheli/whirlybird/raw/dev/core/interactions/mod.ts";
