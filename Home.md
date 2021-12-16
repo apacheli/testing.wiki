@@ -22,4 +22,6 @@ The Whirlybird manual will cover the most important topics related to using Whir
   - **4.3.** [[Built-in Logging]]
   - **4.4.** [[Generated Documentation Reference]]
 
-[[Next Article &#8594;|Getting Started]]
+#
+
+[[Next Article: Getting Started &#8594;|Getting Started]]
