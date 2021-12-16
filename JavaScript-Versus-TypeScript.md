@@ -1,6 +1,6 @@
 You can use whichever of the two languages that you prefer. You can also use them both simultaneously. You can even use JavaScript even though Whirlybird is written in TypeScript.
 
-For additional info: https://deno.land/manual/typescript
+For additional information: https://deno.land/manual/typescript
 
 #
 
