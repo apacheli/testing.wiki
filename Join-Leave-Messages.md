@@ -69,9 +69,7 @@ When connecting to the gateway, you must include the `GUILD_MEMBERS` intent.
 
 ```ts
 const gateway = new GatewayClient(token, {
-  handleEvent: (payload) => {
-    console.log(`Got an event: ${payload.t}`);
-  },
+  handleEvent,
   intents: GatewayIntents.GuildMessages | GatewayIntents.GuildMembers,
   url: "wss://gateway.discord.gg?v=9",
 });
