@@ -1,8 +1,8 @@
 The Whirlybird manual will cover the most important topics related to using Whirlybird to power a Discord bot.
 
-- **1.** [Getting Started](Getting Started)
-  - **1.1.** Setting up a Discord application
-  - **1.2.** Installing Deno
+- **1.** [Getting Started](Getting-Started)
+  - **1.1.** [Setting up a Discord application](Setting-up-a-Discord-application)
+  - **1.2.** [Installing Deno](Installing-Deno)
   - **1.3.** Installing Whirlybird
   - **1.4.** Ping-pong!
 - **2.** Setting up a development environment
