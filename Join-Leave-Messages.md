@@ -65,6 +65,18 @@ In each of the cases:
     }
 ```
 
+When connecting to the gateway, you must include the `GUILD_MEMBERS` intent.
+
+```ts
+const gateway = new GatewayClient(token, {
+  handleEvent: (payload) => {
+    console.log(`Got an event: ${payload.t}`);
+  },
+  intents: GatewayIntents.GuildMessages | GatewayIntents.GuildMembers,
+  url: "wss://gateway.discord.gg?v=9",
+});
+```
+
 #
 
 [[&#8592; Previous Article: Programming a Ban Command|Programming a Ban Command]] | [[Next Article: Using Environment Variables &#8594;|Using Environment Variables]]
