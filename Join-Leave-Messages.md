@@ -37,7 +37,7 @@ To send a message, you can use [`core/http`](https://github.com/apacheli/whirlyb
 export * from "https://raw.githubusercontent.com/apacheli/whirlybird/dev/core/http/mod.ts";
 ```
 
-Next, specify the ID of the channel that you want your application to send join/leave messages to. Replace `<CHANNEL_ID>` with your desired channel's ID.
+Next, specify the ID of the channel. Replace `<CHANNEL_ID>` with your desired channel's ID.
 
 ```ts
 const channelId = "<CHANNEL_ID>";
