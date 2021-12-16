@@ -1,0 +1,75 @@
+For this ping-pong example, you need to import 3 of the core modules: `core/gateway`, `core/http`, and `core/types`. In your `deps.ts` file:
+
+```ts
+export * from "https://github.com/apacheli/whirlybird/raw/dev/core/gateway/mod.ts";
+export * from "https://github.com/apacheli/whirlybird/raw/dev/core/http/mod.ts";
+export * from "https://github.com/apacheli/whirlybird/raw/dev/core/types/mod.ts";
+```
+
+In your `main.ts` file:
+
+```ts
+import {
+  GatewayClient,
+  GatewayEvents,
+  GatewayIntents,
+  HandleEvent,
+  HttpClient,
+} from "./deps.ts";
+
+const token = `Bot ${Deno.env.get("BOT_TOKEN")}`;
+
+const http = new HttpClient(token);
+
+const handleEvent: HandleEvent = (payload) => {
+  switch (payload.t) {
+    case GatewayEvents.MessageCreate: {
+      if (payload.d.content === "!ping") {
+        http.createMessage(payload.d.channel_id, {
+          content: "pong!",
+        });
+      }
+      break;
+    }
+  }
+};
+
+const gateway = new GatewayClient(token, {
+  allShardsReady: () => console.log("Hello, World!"),
+  handleEvent,
+  intents: GatewayIntents.GuildMessages,
+  url: `wss://gateway.discord.gg?v=9`,
+});
+
+await gateway.connect();
+```
+
+This function will run whenever a shard receives an incoming event from the Discord gateway. Whenever a message gets sent that says `!ping`, your bot will reply with `pong!`.
+
+```ts
+const handleEvent: HandleEvent = (payload) => {
+  switch (payload.t) {
+    case GatewayEvents.MessageCreate: {
+      if (payload.d.content === "!ping") {
+        http.createMessage(payload.d.channel_id, {
+          content: "pong!",
+        });
+      }
+      break;
+    }
+  }
+};
+```
+
+This part of the code creates our access to the Discord gateway. Whenever all shards are ready, "Hello, World!" will be logged into your console. For something as minimal as this, the only intent you will need to enable is guild messages.
+
+```ts
+const gateway = new GatewayClient(token, {
+  allShardsReady: () => console.log("Hello, World!"),
+  handleEvent,
+  intents: GatewayIntents.GuildMessages,
+  url: `wss://gateway.discord.gg?v=9`,
+});
+```
+
+[[&#8592; Previous Article|Installing Whirlybird]] | [[Next Article &#8594;|Setting Up a Development Environment]]
