@@ -1,4 +1,4 @@
-For this ping-pong example, you need to import 3 of the core modules: `core/gateway`, `core/http`, and `core/types`. In your `deps.ts` file:
+For this ping-pong example, you need to import 3 of the core modules: [`core/gateway`](https://github.com/apacheli/whirlybird/tree/dev/core/gateway), [`core/http`](https://github.com/apacheli/whirlybird/tree/dev/core/http), and [`core/types`](https://github.com/apacheli/whirlybird/tree/dev/core/types). In your `deps.ts` file:
 
 ```ts
 export * from "https://github.com/apacheli/whirlybird/raw/dev/core/gateway/mod.ts";
