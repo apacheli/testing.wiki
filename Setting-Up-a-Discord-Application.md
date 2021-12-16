@@ -20,4 +20,6 @@ Enable the `bot` scope. You can also enable the `application.commands` scope if 
 
 At the bottom will be your generated URL. When you visit the URL, it will prompt a application invitation. Select the desired server you wish to add your application, and then click "Authorize."
 
+#
+
 [[&#8592; Previous Article: Getting Started|Getting Started]] | [[Next Article: Installing Deno &#8594;|Installing Deno]]
