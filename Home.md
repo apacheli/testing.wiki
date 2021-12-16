@@ -18,4 +18,4 @@ The Whirlybird manual will cover the most important topics related to using Whir
   - **4.2.** [[Core Modules]]
   - **4.3.** [[Generated Documentation Reference]]
 
-[[Next Article|Getting Started]]
+[[Next Article &#8594;|Getting Started]]
