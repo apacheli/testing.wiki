@@ -40,7 +40,7 @@ export * from "https://raw.githubusercontent.com/apacheli/whirlybird/dev/core/ht
 Next, specify the ID of the channel that you want your application to send join/leave messages to:
 
 ```ts
-const joinLeaveChannelid = "826605722397442089";
+const channelId = Deno.env.get("CHANNEL_ID")!;
 ```
 
 In each of the cases:
@@ -49,7 +49,7 @@ In each of the cases:
     case GatewayEvents.GuildMemberAdd: {
       const member = payload.d;
 
-      await http.createMessage(joinLeaveChannelid, {
+      await http.createMessage(channelId, {
         content: `Welcome, ${member.user.username}.`,
       });
       break;
@@ -58,7 +58,7 @@ In each of the cases:
     case GatewayEvents.GuildMembeRemove: {
       const member = payload.d;
 
-      await http.createMessage(joinLeaveChannelid, {
+      await http.createMessage(channelId, {
         content: `Goodbye, ${member.user.username}.`,
       });
       break;
