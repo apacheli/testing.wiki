@@ -18,9 +18,9 @@ Logger levels:
 Whirlybird also provides logger colors. Some operating systems or source-code editors may not support every color.
 
 ```ts
-import { info, yellow } from "https://github.com/apacheli/whirlybird/raw/dev/core/util/mod.ts";
+import { logger } from "https://github.com/apacheli/whirlybird/raw/dev/core/util/mod.ts";
 
-info(`Woah, this ${yellow("message")} is yellow!`);
+logger.info(`Woah, this ${logger.yellow("message")} is yellow!`);
 ```
 
 #
