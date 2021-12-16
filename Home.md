@@ -18,4 +18,4 @@ The Whirlybird manual will cover the most important topics related to using Whir
   - [**4.2.** Core modules](Core-modules)
   - [**4.3.** Generated documentation reference](Generated-documentation-reference)
 
-<p align="center">&#8701 Previous Page | [Next Page &#8594](Getting-started)</p>
+<p align="center">&#8701 Previous Page | <a href="Getting-started">Next Page &#8594<a></p>
