@@ -2,9 +2,7 @@ To know if someone has joined your server, you need to connect to the gateway. A
 
 ![](https://user-images.githubusercontent.com/43933794/146430539-3c0f7ed5-06ee-49ff-8379-ba821b549cc3.png)
 
-To connect to the gateway, you can use [`core/gateway`](https://github.com/apacheli/whirlybird/tree/dev/core/gateway).
-
-In your `deps.ts` file:
+To connect to the gateway, you can use [`core/gateway`](https://github.com/apacheli/whirlybird/tree/dev/core/gateway). In your `deps.ts` file:
 
 ```ts
 export * from "https://github.com/apacheli/whirlybird/raw/dev/core/gateway/mod.ts";
@@ -31,6 +29,40 @@ const handleEvent: HandleEvent = (payload) => {
     }
   }
 };
+```
+
+To send a message, you can use [`core/http`](https://github.com/apacheli/whirlybird/tree/dev/core/http). In your `deps.ts` file:
+
+```ts
+export * from "https://raw.githubusercontent.com/apacheli/whirlybird/dev/core/http/mod.ts";
+```
+
+Next, specify the ID of the channel that you want your application to send join/leave messages to:
+
+```ts
+const joinLeaveChannelid = "826605722397442089";
+```
+
+In each of the cases:
+
+```ts
+    case GatewayEvents.GuildMemberAdd: {
+      const member = payload.d;
+
+      await http.createMessage(joinLeaveChannelid, {
+        content: `Welcome, ${member.user.username}.`,
+      });
+      break;
+    }
+
+    case GatewayEvents.GuildMembeRemove: {
+      const member = payload.d;
+
+      await http.createMessage(joinLeaveChannelid, {
+        content: `Goodbye, ${member.user.username}.`,
+      });
+      break;
+    }
 ```
 
 #
