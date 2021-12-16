@@ -8,7 +8,7 @@ Here are some source-code editor recommendations:
 - [Vim](https://www.vim.org/)
 - [GNU Emacs](https://www.gnu.org/software/emacs/)
 
-There are many more source-code editors out there waiting to be your favorite. You can also just use the default text editor on your operating system if you wish. Additionally, you can [read up on the Deno manual](https://deno.land/manual@v1.16.4/getting_started/setup_your_environment) for more details.
+There are many more source-code editors out there waiting to be your favorite. You can also just use the default text editor on your operating system if you wish. Additionally, you can [read up on the Deno manual](https://deno.land/manual/getting_started/setup_your_environment) for more details.
 
 #
 
