@@ -17,7 +17,7 @@ import {
   HttpClient,
 } from "./deps.ts";
 
-const token = `Bot ${Deno.env.get("BOT_TOKEN")}`;
+const token = "Bot <TOKEN>";
 
 const http = new HttpClient(token);
 
@@ -43,6 +43,14 @@ const gateway = new GatewayClient(token, {
 
 await gateway.connect();
 ```
+
+Replace `<TOKEN>` with your bot's token. To get your bot's token, you can visit the [Discord Developer Portal](https://discord.com/developers/applications). Although it is unrecommended to hard-code your bot's token into your program, we will do it here for demonstration purposes.
+
+```ts
+const token = "Bot <TOKEN>";
+```
+
+![](https://user-images.githubusercontent.com/43933794/146322094-ec88670a-cef2-4065-af8f-815c2cf8d640.png)
 
 This function will run whenever a shard receives an incoming event from the Discord gateway. Whenever a message gets sent that says `!ping`, your bot will reply with `pong!`.
 
