@@ -15,3 +15,7 @@
 ## [`core/util`](https://github.com/apacheli/whirlybird/tree/dev/core/util)
 
 ## `core/voice`
+
+#
+
+[[&#8592; Previous Article: History of Whirlybird|History of Whirlybird]] | [[Next Article: Built-in Logging &#8594;|Built-in Logging]]
