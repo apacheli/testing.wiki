@@ -2,7 +2,7 @@ Installing Whirlybird into your program is as simple as importing them directly 
 
 [See the Deno manual](https://deno.land/manual/examples/manage_dependencies) to learn how to manage dependencies.
 
-[`core/gateway`](../tree/dev/core/gateway) and [`core/http`](../tree/dev/core/http) are generally recommended for most end-users. These two modules expose the main functionality of most bots.
+[`core/gateway`](https://github.com/apacheli/whirlybird/tree/dev/core/gateway) and [`core/http`](https://github.com/apacheli/whirlybird/tree/dev/core/http) are generally recommended for most end-users. These two modules expose the main functionality of most bots.
 
 In your `deps.ts` file:
 
@@ -17,4 +17,12 @@ In your `main.ts` file:
 import { GatewayClient, HttpClient } from "./deps.ts";
 ```
 
-Whirlybird also provides
+Whirlybird also provides 3 additional modules that can import if you need them:
+
+```ts
+export * from "https://github.com/apacheli/whirlybird/raw/dev/core/interactions/mod.ts";
+export * from "https://github.com/apacheli/whirlybird/raw/dev/core/types/mod.ts";
+export * from "https://github.com/apacheli/whirlybird/raw/dev/core/util/mod.ts";
+```
+
+[[&#8592; Previous Article|Installing Deno]] | [[Next Article &#8594;|Ping-Pong!]]
