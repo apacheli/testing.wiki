@@ -18,7 +18,7 @@ Enable the `bot` scope. You can also enable the `application.commands` scope if 
 
 ![](https://user-images.githubusercontent.com/43933794/146305897-35fc9924-02b2-4ed9-92ab-59ac431b1d9a.png)
 
-At the bottom will be your generated URL. When you visit the URL, it will prompt a application invitation. Select the desired server you wish to add your application, and then click "Authorize."
+At the bottom will be your generated URL. When you visit the URL, it will prompt an application invitation. Select the desired server you wish to add your application, and then click "Authorize."
 
 #
 
