@@ -5,4 +5,6 @@ This chapter will discuss how you can create a Discord application and get it ru
 - [[Installing Whirlybird]]
 - [[Ping-Pong!]]
 
-[[&#8592; Previous Article|Home]] | [[Next Article &#8594;|Setting Up a Discord Application]]
+#
+
+[[&#8592; Previous Article: Home|Home]] | [[Next Article: Setting Up a Discord Application &#8594;|Setting Up a Discord Application]]
