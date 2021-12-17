@@ -8,7 +8,7 @@ If you are on the Discord homepage (https://discord.com/), scroll to the bottom 
 
 Click "New Application." It will prompt you to input a name for your application.
 
-Click "Bot" and then click "Add Bot." It will open a prompt asking if you want your application to become a bot. Confirm by clicking "Yes, do it!"
+Click "Bot" and then click "Add Bot." It will open another prompt asking if you want your application to become a bot. Confirm by clicking "Yes, do it!"
 
 ![](https://user-images.githubusercontent.com/43933794/146304714-3a624b7d-cf72-4e26-a878-08898344c342.png)
 
