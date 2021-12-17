@@ -50,7 +50,7 @@ It will provide a function named `handleRequestEvent`. This will automatically v
 
 ```ts
 import {
-  Handler,
+  type Handler,
   handleRequestEvent,
   InteractionCallbackType,
 } from "./deps.ts";
