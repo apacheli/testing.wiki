@@ -13,7 +13,7 @@ import {
   GatewayClient,
   GatewayEvents,
   GatewayIntents,
-  HandleEvent,
+  type HandleEvent,
   HttpClient,
 } from "./deps.ts";
 
