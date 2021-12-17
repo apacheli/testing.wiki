@@ -2,6 +2,8 @@ These core modules provide most of the functionality for a Discord application t
 
 ## `core/cache`
 
+TODO
+
 ## [`core/gateway`](https://github.com/apacheli/whirlybird/tree/dev/core/gateway)
 
 This module allows your Discord application to connect to the Discord gateway and receive incoming events in real-time.
@@ -23,13 +25,25 @@ Whirlybird will make 2 attempts at preventing `429`s: before and after a request
 
 ## `core/oauth2`
 
+TODO
+
 ## `core/rpc`
+
+TODO
 
 ## [`core/types`](https://github.com/apacheli/whirlybird/tree/dev/core/types)
 
+This module expose TypeScript types that are reflection of the [Discord Developer Documentation](https://discord.dev/).
+
+- Source: https://github.com/discord/discord-api-docs
+
 ## [`core/util`](https://github.com/apacheli/whirlybird/tree/dev/core/util)
 
+This module provides utilities for the rest of the core modules to consume. You can also use them in your project as well.
+
 ## `core/voice`
+
+TODO
 
 #
 
