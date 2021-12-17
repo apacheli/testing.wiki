@@ -35,7 +35,7 @@ TODO
 
 ## [`core/types`](https://github.com/apacheli/whirlybird/tree/dev/core/types)
 
-This module expose TypeScript types that are reflection of the [Discord Developer Documentation](https://discord.dev/). Additionally, the source can be viewed here: https://github.com/discord/discord-api-docs
+This module expose TypeScript types that reflect the [Discord Developer Documentation](https://discord.dev/). Additionally, the source can be viewed here: https://github.com/discord/discord-api-docs
 
 ## [`core/util`](https://github.com/apacheli/whirlybird/tree/dev/core/util)
 
