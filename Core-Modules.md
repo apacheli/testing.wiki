@@ -13,8 +13,8 @@ This module allows your Discord application to make HTTP requests to Discord. Wh
 How Whirlybird stores and handles rate limits:
 
 ```ts
-"{http_method_name}_{...major_parameters}" -> bucket
-"{bucket}.{...major_parameters}" -> rate limit
+"{http_method_name}_{major_parameters}" -> bucket
+"{bucket}_{major_parameters}" -> rate limit
 ```
 
 Whirlybird will make 2 attempts at preventing `429`s: before and after a request.
