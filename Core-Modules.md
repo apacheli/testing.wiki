@@ -23,6 +23,8 @@ Whirlybird will make 2 attempts at preventing `429`s: before and after a request
 
 ## [`core/interactions`](https://github.com/apacheli/whirlybird/tree/dev/core/interactions)
 
+This module provides tools to help verify incoming requests to your HTTP server. It also provides tools such as an application command builder and a message component builder.
+
 ## `core/oauth2`
 
 TODO
@@ -33,9 +35,7 @@ TODO
 
 ## [`core/types`](https://github.com/apacheli/whirlybird/tree/dev/core/types)
 
-This module expose TypeScript types that are reflection of the [Discord Developer Documentation](https://discord.dev/).
-
-- Source: https://github.com/discord/discord-api-docs
+This module expose TypeScript types that are reflection of the [Discord Developer Documentation](https://discord.dev/). Additionally, the source can be viewed here: https://github.com/discord/discord-api-docs
 
 ## [`core/util`](https://github.com/apacheli/whirlybird/tree/dev/core/util)
 
