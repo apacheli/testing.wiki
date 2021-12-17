@@ -1,3 +1,5 @@
+These core modules provide most of the functionality for a Discord application to run.
+
 ## `core/client`
 
 ## [`core/gateway`](https://github.com/apacheli/whirlybird/tree/dev/core/gateway)
